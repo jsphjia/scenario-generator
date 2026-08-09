@@ -16,6 +16,7 @@ SCENARIO_FILENAME = "scenario.xosc"
 ROAD_FILENAME = "road.xodr"
 VEHICLE_CATALOG_FILENAME = "vehicle_catalog.xosc"
 PEDESTRIAN_CATALOG_FILENAME = "pedestrian_catalog.xosc"
+SPEC_FILENAME = "spec.json"
 
 
 def scenario_dir(scenario_id: str, create: bool = True) -> str:
@@ -41,3 +42,7 @@ def vehicle_catalog_path(scenario_id: str) -> str:
 
 def pedestrian_catalog_path(scenario_id: str) -> str:
     return os.path.join(scenario_dir(scenario_id, create=False), PEDESTRIAN_CATALOG_FILENAME)
+
+
+def spec_json_path(scenario_id: str) -> str:
+    return os.path.join(scenario_dir(scenario_id, create=False), SPEC_FILENAME)
